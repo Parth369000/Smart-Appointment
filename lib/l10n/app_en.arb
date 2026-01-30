@@ -1,0 +1,14 @@
+{
+  "hello": "Hello",
+  "findSpecialist": "Find your specialist today",
+  "searchHint": "Search doctor, service...",
+  "upcomingAppointment": "Upcoming Appointment",
+  "services": "Services",
+  "seeAll": "See All",
+  "home": "Home",
+  "queue": "Queue",
+  "bookings": "Bookings",
+  "profile": "Profile",
+  "language": "Language",
+  "changeLanguage": "Change Language"
+}

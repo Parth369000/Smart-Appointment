@@ -1,0 +1,14 @@
+{
+  "hello": "नमस्ते",
+  "findSpecialist": "आज ही अपना विशेषज्ञ खोजें",
+  "searchHint": "डिलॉक्टर, सेवा खोजें...",
+  "upcomingAppointment": "आगामी नियुक्ति",
+  "services": "सेवाएं",
+  "seeAll": "सभी देखें",
+  "home": "होम",
+  "queue": "कतार",
+  "bookings": "बुकिंग",
+  "profile": "प्रोफाइल",
+  "language": "भाषा",
+  "changeLanguage": "भाषा बदलें"
+}
